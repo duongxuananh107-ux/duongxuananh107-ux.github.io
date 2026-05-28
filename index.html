@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dương Xuân Anh | Procurement & Supply Chain Portfolio</title>
+    <meta name="description" content="Personal portfolio of Dương Xuân Anh, a second-year International Economics student at Foreign Trade University specializing in Procurement & Supply Chain Management.">
+    <meta name="keywords" content="Duong Xuan Anh, Procurement, Supply Chain, Logistics, Foreign Trade University, FTU, Portfolio, Intern">
+    <meta name="author" content="Dương Xuân Anh">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dương Xuân Anh | Procurement & Supply Chain Portfolio">
+    <meta property="og:description" content="Explore the portfolio of Dương Xuân Anh - Procurement & Supply Chain Intern. Highlighting academic projects, leadership at Global Economics Club, and technical skills.">
+    <meta property="og:image" content="avatar.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Celestial Canvas Background -->
+    <canvas id="space-canvas"></canvas>
+
+    <!-- Universe Nebula Gradients (CSS Background Blur Elements) -->
+    <div class="nebula nebula-1" id="nebula-purple"></div>
+    <div class="nebula nebula-2" id="nebula-blue"></div>
+    <div class="nebula nebula-3" id="nebula-cyan"></div>
+
+    <!-- Header & Navigation -->
+    <header class="glass-header" id="main-header">
+        <div class="header-container">
+            <a href="#hero" class="logo" id="nav-logo">
+                <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" stroke-dasharray="4 2" />
+                    <circle cx="12" cy="12" r="4" fill="var(--color-cyan)" />
+                    <circle cx="6" cy="6" r="1.5" fill="var(--color-purple)" />
+                </svg>
+                <span class="logo-text">ANH<span class="highlight">.DX</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-navigation-menu">
+                <a href="#about" class="nav-link" id="link-about">About</a>
+                <a href="#education" class="nav-link" id="link-education">Education</a>
+                <a href="#projects" class="nav-link" id="link-projects">Projects</a>
+                <a href="#activities" class="nav-link" id="link-activities">Activities</a>
+                <a href="#skills" class="nav-link" id="link-skills">Skills</a>
+                <a href="#contact" class="nav-link contact-btn" id="link-contact">Contact</a>
+            </nav>
+
+            <button class="mobile-nav-toggle" aria-label="Toggle menu" id="btn-mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <nav class="mobile-nav-menu" id="mobile-navigation-drawer">
+            <a href="#about" class="mobile-nav-link" id="mob-link-about">About</a>
+            <a href="#education" class="mobile-nav-link" id="mob-link-education">Education</a>
+            <a href="#projects" class="mobile-nav-link" id="mob-link-projects">Projects</a>
+            <a href="#activities" class="mobile-nav-link" id="mob-link-activities">Activities</a>
+            <a href="#skills" class="mobile-nav-link" id="mob-link-skills">Skills</a>
+            <a href="#contact" class="mobile-nav-link mobile-contact-btn" id="mob-link-contact">Contact</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-wrapper fade-in-up">
+                        <span class="space-badge">
+                            <span class="badge-dot"></span> Seeking Internship • June - August
+                        </span>
+                    </div>
+                    <h1 class="hero-title fade-in-up delay-1">
+                        Dương Xuân Anh
+                    </h1>
+                    <h2 class="hero-subtitle fade-in-up delay-2">
+                        Procurement & Supply Chain <span class="gradient-text">Enthusiast</span>
+                    </h2>
+                    <p class="hero-description fade-in-up delay-3">
+                        Second-year student specializing in Logistics & Supply Chain Management at Foreign Trade University. Combining strong theoretical foundations, practical certifications, and analytical skills to optimize business value.
+                    </p>
+                    <div class="hero-actions fade-in-up delay-4">
+                        <a href="#contact" class="btn btn-primary" id="btn-hero-contact">
+                            <span>Establish Connection</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary" id="btn-hero-projects">
+                            <span>Explore Mission Logs</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in-up delay-3">
+                    <div class="solar-system-container">
+                        <!-- The Sun (Dương Xuân Anh) -->
+                        <div class="solar-sun" id="solar-sun-node" title="Dương Xuân Anh">
+                            <div class="sun-glow"></div>
+                            <img src="avatar.png" alt="Dương Xuân Anh" class="sun-avatar" id="img-sun-avatar">
+                        </div>
+
+                        <!-- Orbit 1: Mercury (About Me) -->
+                        <div class="solar-orbit orbit-mercury">
+                            <a href="#about" class="solar-planet planet-mercury" title="Mercury: About Me" id="planet-about">
+                                <span class="planet-tooltip">About Me</span>
+                            </a>
+                        </div>
+
+                        <!-- Orbit 2: Venus (Education) -->
+                        <div class="solar-orbit orbit-venus">
+                            <a href="#education" class="solar-planet planet-venus" title="Venus: Education" id="planet-education">
+                                <span class="planet-tooltip">Education</span>
+                            </a>
+                        </div>
+
+                        <!-- Orbit 3: Earth (Projects) -->
+                        <div class="solar-orbit orbit-earth">
+                            <a href="#projects" class="solar-planet planet-earth" title="Earth: Projects" id="planet-projects">
+                                <span class="planet-tooltip">Projects</span>
+                            </a>
+                        </div>
+
+                        <!-- Orbit 4: Mars (Activities) -->
+                        <div class="solar-orbit orbit-mars">
+                            <a href="#activities" class="solar-planet planet-mars" title="Mars: Activities" id="planet-activities">
+                                <span class="planet-tooltip">Activities</span>
+                            </a>
+                        </div>
+
+                        <!-- Orbit 5: Jupiter (Skills) -->
+                        <div class="solar-orbit orbit-jupiter">
+                            <a href="#skills" class="solar-planet planet-jupiter" title="Jupiter: Technical Skills" id="planet-skills">
+                                <span class="planet-tooltip">Skills</span>
+                            </a>
+                        </div>
+
+                        <!-- Orbit 6: Saturn (Languages & Focus) -->
+                        <div class="solar-orbit orbit-saturn">
+                            <a href="#skills" class="solar-planet planet-saturn" title="Saturn: Languages" id="planet-saturn-node">
+                                <div class="saturn-rings"></div>
+                                <span class="planet-tooltip">Languages</span>
+                            </a>
+                        </div>
+
+                        <!-- Orbit 7: Neptune (Contact) -->
+                        <div class="solar-orbit orbit-neptune">
+                            <a href="#contact" class="solar-planet planet-neptune" title="Neptune: Contact" id="planet-contact">
+                                <span class="planet-tooltip">Contact</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator" id="scroll-indicator-arrow">
+                <span class="mouse-icon">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow-down"></span>
+            </div>
+        </section>
+
+        <!-- About/Summary Section -->
+        <section id="about" class="section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="section-number">01.</span> Mission Briefing</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Professional Overview</h3>
+                        <p class="highlight-paragraph">
+                            I am a highly motivated student specializing in Logistics and Supply Chain Management. With a rigorous academic training at Foreign Trade University (FTU) and hands-on course accomplishments, I've developed a profound understanding of global trade flows, import-export operations, and procurement mechanics.
+                        </p>
+                        <p>
+                            My approach integrates data-driven analysis with active problem solving. I thrive in structured procurement roles where I can leverage tools like Power BI and advanced Excel to streamline sourcing, analyze RFQ comparisons, and manage supplier relationships.
+                        </p>
+                        
+                        <div class="quick-facts-grid">
+                            <div class="fact-item">
+                                <span class="fact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                                </span>
+                                <div>
+                                    <h4>Specialization</h4>
+                                    <p>Logistics & Supply Chain Management</p>
+                                </div>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                </span>
+                                <div>
+                                    <h4>Availability</h4>
+                                    <p>Full-time (June - August)</p>
+                                </div>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                                </span>
+                                <div>
+                                    <h4>Core Strengths</h4>
+                                    <p>Data Analysis & Sourcing Mechanics</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="section-number">02.</span> Academic Orbit</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="education-container">
+                    <div class="education-timeline-line"></div>
+                    
+                    <div class="education-block glass-card">
+                        <div class="timeline-dot"></div>
+                        <div class="card-glow"></div>
+                        <div class="education-header">
+                            <div>
+                                <span class="timeline-date">09/2024 - 02/2028 (Expected)</span>
+                                <h3>Foreign Trade University (FTU)</h3>
+                                <p class="degree-title">Bachelor of International Economics (Advanced Program)</p>
+                                <p class="location-badge">Hanoi Campus</p>
+                            </div>
+                            <div class="gpa-badge-container">
+                                <div class="gpa-circle">
+                                    <svg class="progress-ring" width="80" height="80">
+                                        <circle class="progress-ring-circle-bg" stroke="rgba(255,255,255,0.05)" stroke-width="6" fill="transparent" r="34" cx="40" cy="40"/>
+                                        <circle class="progress-ring-circle" stroke="var(--color-cyan)" stroke-width="6" stroke-dasharray="213.6" stroke-dashoffset="4.27" fill="transparent" r="34" cx="40" cy="40"/>
+                                    </svg>
+                                    <div class="gpa-text">
+                                        <span class="gpa-number">3.92</span>
+                                        <span class="gpa-total">/4.0</span>
+                                    </div>
+                                </div>
+                                <span class="gpa-label">Cumulative GPA</span>
+                            </div>
+                        </div>
+                        
+                        <div class="education-details">
+                            <h4 class="details-heading">Honors & Achievements</h4>
+                            <ul class="achievements-list">
+                                <li>
+                                    <span class="award-icon">🏆</span>
+                                    <div>
+                                        <strong>FTU Academic Scholarship (03 Semesters)</strong>
+                                        <p>Awarded for Semester 1 & 2 of School Year 2024-2025, and Semester 1 of School Year 2025-2026 for outstanding academic performance.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            
+                            <h4 class="details-heading">Relevant Academic Scope</h4>
+                            <div class="academic-tags">
+                                <span class="tag">Incoterms 2020</span>
+                                <span class="tag">Procurement Process</span>
+                                <span class="tag">Import-Export Procedures</span>
+                                <span class="tag">International Payment Methods</span>
+                                <span class="tag">Logistics Frameworks</span>
+                                <span class="tag">Supply Chain Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects & Courses Section -->
+        <section id="projects" class="section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="section-number">03.</span> Mission Logs</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-header">
+                            <span class="project-year">2026</span>
+                            <div class="project-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                            </div>
+                        </div>
+                        <h3>Supply Chain Foundation Course</h3>
+                        <p class="project-institution">Wyler in Uni</p>
+                        
+                        <div class="project-details-tabs">
+                            <div class="tab-content active">
+                                <ul class="project-bullet-list">
+                                    <li><strong>Demand Forecasting & Inventory:</strong> Applied ABC-XYZ analysis and calculated safety stocks to optimize storage holding costs.</li>
+                                    <li><strong>S&OP & Planning:</strong> Developed Sales & Operations Plans, Master Production Schedules (MPS), and Material Requirements Planning (MRP) simulations.</li>
+                                    <li><strong>Procurement Process:</strong> Gained hands-on experience in strategic sourcing, RFQ comparisons, supplier evaluation matricies, and generating professional Purchase Orders (PO).</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="project-footer">
+                            <span class="skill-pill">S&OP</span>
+                            <span class="skill-pill">RFQ Analysis</span>
+                            <span class="skill-pill">Sourcing</span>
+                            <span class="skill-pill">Inventory</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="project-header">
+                            <span class="project-year">2025</span>
+                            <div class="project-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                            </div>
+                        </div>
+                        <h3>Import-Export Operations Course</h3>
+                        <p class="project-institution">Foreign Trade University Hanoi</p>
+                        
+                        <div class="project-details-tabs">
+                            <div class="tab-content active">
+                                <ul class="project-bullet-list">
+                                    <li><strong>Trade Documentation:</strong> Mastered the structures of sale contracts, B/L, Commercial Invoices, Packing Lists, and Certificates of Origin (C/O).</li>
+                                    <li><strong>Logistics & Insurance:</strong> Analyzed international transportation systems, cargo insurance policies, and global freight forwarding mechanics.</li>
+                                    <li><strong>Payment Methods:</strong> Acquired full proficiency in processing Letters of Credit (L/C) and Telegraphic Transfers (T/T).</li>
+                                    <li><strong>Group Project:</strong> Analyzed the Import Contract and Implementation Procedure between *KAISER VIETNAM CO., LTD* and *KAISER INTERNATIONAL CO., LTD*.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="project-footer">
+                            <span class="skill-pill">Incoterms 2020</span>
+                            <span class="skill-pill">L/C & T/T</span>
+                            <span class="skill-pill">Contracts</span>
+                            <span class="skill-pill">Kaiser Case Study</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership & Activities Section -->
+        <section id="activities" class="section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="section-number">04.</span> Orbit of Influence</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="activities-wrapper">
+                    <!-- Global Economics Club FTU -->
+                    <div class="activity-block glass-card">
+                        <div class="activity-glow"></div>
+                        <div class="activity-meta">
+                            <span class="activity-duration">11/2024 - Present</span>
+                            <span class="activity-org-badge">GEC FTU</span>
+                        </div>
+                        <h3>Global Economics Club (GEC FTU)</h3>
+                        
+                        <div class="role-timeline">
+                            <div class="role-item">
+                                <div class="role-marker"></div>
+                                <div class="role-body">
+                                    <h4 class="role-title">Head of Research & Development Department</h4>
+                                    <span class="role-date">08/2025 - Present</span>
+                                    <p>Directing research campaigns, managing junior analysts, structuring database reports on global economic indicators, and leading content curation for club projects.</p>
+                                </div>
+                            </div>
+                            <div class="role-item">
+                                <div class="role-marker"></div>
+                                <div class="role-body">
+                                    <h4 class="role-title">Member of Research & Development Department</h4>
+                                    <span class="role-date">11/2024 - 08/2025</span>
+                                    <p>Conducted analysis on trade flows, compiled economic digests, and assisted in organizing academic competitions for students.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Other Activities Grid -->
+                    <div class="other-activities-grid">
+                        <div class="small-activity-card glass-card">
+                            <div class="card-glow"></div>
+                            <div class="small-activity-header">
+                                <span class="activity-year">2024</span>
+                                <span class="activity-org">Connecting Heart Club FTU</span>
+                            </div>
+                            <h3>Event Collaborator</h3>
+                            <p class="activity-desc">"Ngày hội hiến máu FTU" – Assisted in logistical prep, coordinated volunteer shifts, and handled public relations communications during the blood donation drive event.</p>
+                        </div>
+                        
+                        <div class="small-activity-card glass-card">
+                            <div class="card-glow"></div>
+                            <div class="small-activity-header">
+                                <span class="activity-year">2022 - 2023</span>
+                                <span class="activity-org">Thang Long Go Green</span>
+                            </div>
+                            <h3>Member of Public Relations Department</h3>
+                            <p class="activity-desc">Developed content schedules, drafted environmental awareness campaigns, and supported public relations tasks to foster green living initiatives among youths.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="section-number">05.</span> System Capabilities</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Technical Core -->
+                    <div class="skill-category-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Technical Skills</h3>
+                        <div class="skills-list">
+                            <!-- Skill Bar Item -->
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Data Analysis (Intermediate Excel)</span>
+                                    <span>Advanced</span>
+                                </div>
+                                <p class="skill-subtext">VLOOKUP, INDEX/MATCH, SUMIFS, Power Query, Pivot Tables, Power Pivot</p>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Data Visualization (Power BI)</span>
+                                    <span>Intermediate</span>
+                                </div>
+                                <p class="skill-subtext">Dashboard design, data cleaning, modeling, and interactive reporting</p>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-info">
+                                    <span>Microsoft Office Suite</span>
+                                    <span>Fluent</span>
+                                </div>
+                                <p class="skill-subtext">Word, PowerPoint presentation design, Excel model implementation</p>
+                                <div class="skill-bar-container">
+                                    <div class="skill-bar-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Languages & Communication -->
+                    <div class="skill-category-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Language Constellations</h3>
+                        <div class="languages-flex">
+                            <div class="lang-circle-item">
+                                <div class="lang-circular-progress" data-percent="85" style="--percent: 85; --color: var(--color-cyan);">
+                                    <div class="lang-inner">
+                                        <span class="lang-code">EN</span>
+                                    </div>
+                                </div>
+                                <h4>English</h4>
+                                <p class="lang-detail">IELTS 7.5</p>
+                            </div>
+
+                            <div class="lang-circle-item">
+                                <div class="lang-circular-progress" data-percent="55" style="--percent: 55; --color: var(--color-purple);">
+                                    <div class="lang-inner">
+                                        <span class="lang-code">ZH</span>
+                                    </div>
+                                </div>
+                                <h4>Chinese</h4>
+                                <p class="lang-detail">HSK3</p>
+                            </div>
+                        </div>
+                        
+                        <div class="interpersonal-skills">
+                            <h4>Domain Focus Areas</h4>
+                            <div class="domain-pills">
+                                <span>Procurement Logistics</span>
+                                <span>RFQ Evaluation</span>
+                                <span>Contract Compliance</span>
+                                <span>Supplier Sourcing</span>
+                                <span>Inventory Analysis</span>
+                                <span>Cross-functional Communication</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="section-number">06.</span> Establish Connection</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Info details -->
+                    <div class="contact-info-panel glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Telemetry Details</h3>
+                        <p>Initiate direct communication channels or transmit network signals to request interviews, detailed records, or intern collaboration profiles.</p>
+                        
+                        <div class="contact-methods">
+                            <!-- Link 1 -->
+                            <a href="mailto:duongxuananh107@gmail.com" class="contact-method-card" id="contact-email">
+                                <span class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </span>
+                                <div class="method-text">
+                                    <span class="method-label">Direct Email</span>
+                                    <span class="method-value">duongxuananh107@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <!-- Link 2 -->
+                            <a href="tel:+84904555663" class="contact-method-card" id="contact-phone">
+                                <span class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </span>
+                                <div class="method-text">
+                                    <span class="method-label">Phone Frequency</span>
+                                    <span class="method-value">(+84) 904-555-663</span>
+                                </div>
+                            </a>
+
+                            <!-- Link 3 -->
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-method-card" id="contact-linkedin">
+                                <span class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </span>
+                                <div class="method-text">
+                                    <span class="method-label">LinkedIn Grid</span>
+                                    <span class="method-value">linkedin.com/in/duongxuananh</span>
+                                </div>
+                            </a>
+
+                            <div class="contact-method-card" id="contact-location">
+                                <span class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </span>
+                                <div class="method-text">
+                                    <span class="method-label">Station Coordinates</span>
+                                    <span class="method-value">Hanoi, Vietnam</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transmission Form -->
+                    <div class="contact-form-panel glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Transmit Message</h3>
+                        <form id="space-transmission-form" class="transmission-form">
+                            <div class="form-group">
+                                <label for="form-name">Sender Identification (Name)</label>
+                                <input type="text" id="form-name" required placeholder="Enter name or agency..." class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Return Frequency (Email)</label>
+                                <input type="email" id="form-email" required placeholder="name@agency.com..." class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Transmission Data (Message)</label>
+                                <textarea id="form-message" required rows="5" placeholder="State your inquiry or mission briefing details here..." class="form-input"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn" id="btn-submit-form">
+                                <span>Transmit Signal</span>
+                                <svg class="submit-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                        
+                        <!-- Success Message Portal -->
+                        <div class="transmission-success" id="transmission-success-portal">
+                            <div class="success-glow"></div>
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-cyan)" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            <h3>Signal Dispatched</h3>
+                            <p>Your transmission has bypassed gravity fields and successfully queued in Dương Xuân Anh's communication bank.</p>
+                            <button type="button" class="btn btn-secondary reset-transmission-btn" id="btn-reset-transmission">
+                                <span>Reset Console</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="space-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Dương Xuân Anh. Orbiting under strict compliance with logistics principles.</p>
+            <p class="credits">Designed and programmed with Universe Aesthetics.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

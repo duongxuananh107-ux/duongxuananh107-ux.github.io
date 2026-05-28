@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-universe",
+  "version": "1.0.0",
+  "description": "Universe-themed personal portfolio for Dương Xuân Anh",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server ./ -p 5173 -o"
+  },
+  "keywords": [
+    "portfolio",
+    "universe",
+    "logistics",
+    "procurement"
+  ],
+  "author": "Dương Xuân Anh",
+  "license": "ISC"
+}
